@@ -2,6 +2,10 @@ Welcome to the beta-issues wiki!
 
 ### Progress of the site:
 
+- 2017.05.16
+Redesign, huge functionality and logic boost, expanded informations
+[![](http://i.imgur.com/b5UqxAi.png)](http://i.imgur.com/b5UqxAi.png)
+
 - 2017.05.15
 Redesign, added functionality, checks, so much doge.
 [![](http://i.imgur.com/zwRuU7D.png)](http://i.imgur.com/zwRuU7D.png)
