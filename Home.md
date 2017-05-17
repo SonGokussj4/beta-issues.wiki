@@ -2,6 +2,10 @@ Welcome to the beta-issues wiki!
 
 ### Progress of the site:
 
+- 2017.05.17
+Remodeled uploading files, Drag & Drop capability, individual numbers
+[![](http://i.imgur.com/TTA2H8l.png)](http://i.imgur.com/TTA2H8l.png)
+
 - 2017.05.16
 Redesign, huge functionality and logic boost, expanded informations
 [![](http://i.imgur.com/b5UqxAi.png)](http://i.imgur.com/b5UqxAi.png)
