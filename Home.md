@@ -3,6 +3,10 @@ Welcome to the beta-issues wiki!
 ### Progress of the site:
 
 - 2017.05.17
+What do I see here? TinyMCE editor for editing details? Totally working? Nice :-)
+[![](http://i.imgur.com/3h6MNBj.png)](http://i.imgur.com/3h6MNBj.png)
+
+- 2017.05.17
 Remodeled uploading files, Drag & Drop capability, individual numbers
 [![](http://i.imgur.com/TTA2H8l.png)](http://i.imgur.com/TTA2H8l.png)
 
